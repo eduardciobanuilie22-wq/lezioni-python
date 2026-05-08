@@ -12,3 +12,9 @@ if eta >= 18:
     print("Sei maggiorenne")
 else:
     print("Sei minorenne")
+
+ripetizioni = int(input("Quante volte vuoi stampare il nome?"))
+contatore = 0
+while contatore < ripetizioni:
+    print(nome)
+    contatore += 1
